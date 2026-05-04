@@ -72,3 +72,5 @@ Fields include:
 
 ## sample dashboard view
 
+https://github.com/APPIKONDAKUMARSAI/Analytical_dashboard/blob/main/analystics_dashboard1.png
+
